@@ -1,0 +1,305 @@
+{
+    "documents": [
+        {
+            "id": "civil_suit_filing",
+            "title": "How to File a Civil Suit",
+            "category": "Filing Procedures",
+            "content": "Filing a civil suit involves the following steps:\n\n1. **Determine Jurisdiction**: Identify the appropriate court based on the subject matter and territorial jurisdiction. Civil suits are typically filed in the District Court or City Civil Court where the cause of action arose or where the defendant resides.\n\n2. **Draft the Plaint**: Prepare a plaint (complaint) that includes:\n   - Name and address of the plaintiff and defendant\n   - Facts of the case in chronological order\n   - Cause of action and when it arose\n   - Relief sought from the court\n   - Valuation of the suit for court fee purposes\n\n3. **Attach Required Documents**:\n   - Identity proof of the plaintiff\n   - Address proof\n   - All documentary evidence supporting your claim\n   - Vakalatnama (if represented by an advocate)\n\n4. **Pay Court Fees**: Calculate and pay the requisite court fee based on the suit valuation. Court fees vary by state and suit type.\n\n5. **File at Filing Counter**: Submit the plaint with documents at the filing counter. You will receive a diary number.\n\n6. **Scrutiny**: The court registry will scrutinize the plaint for any defects.\n\n7. **Registration**: Once approved, the suit is registered and assigned a case number.\n\n8. **Summons Issuance**: The court issues summons to the defendant.",
+            "source": "Code of Civil Procedure, 1908 - Order IV, Order VII",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "civil suit",
+                "plaint",
+                "filing",
+                "court fees",
+                "summons",
+                "jurisdiction"
+            ]
+        },
+        {
+            "id": "hearing_stages",
+            "title": "Stages of a Court Hearing",
+            "category": "Court Proceedings",
+            "content": "A civil court case typically progresses through the following stages:\n\n1. **Filing & Registration**: The plaint is filed and registered with the court.\n\n2. **Summons Stage**: Court issues summons to the defendant, who must appear on the specified date.\n\n3. **Written Statement**: The defendant files a written statement responding to the plaint (typically within 30-90 days).\n\n4. **Replication (Optional)**: The plaintiff may file a replication to the written statement.\n\n5. **Framing of Issues**: The court identifies the disputed points that need to be decided.\n\n6. **Discovery & Inspection**: Parties may request documents from each other and inspect evidence.\n\n7. **Admission/Denial of Documents**: Parties admit or deny the genuineness of documents.\n\n8. **Evidence Stage**:\n   - Plaintiff's evidence (examination-in-chief, cross-examination, re-examination)\n   - Defendant's evidence (same process)\n\n9. **Final Arguments**: Both parties present their legal arguments.\n\n10. **Judgment**: The court delivers its decision, which may include:\n    - Decree in favor of plaintiff or defendant\n    - Directions for relief\n    - Cost orders",
+            "source": "Code of Civil Procedure, 1908 - Order XIV, Order XVIII",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "hearing",
+                "stages",
+                "written statement",
+                "evidence",
+                "judgment",
+                "arguments"
+            ]
+        },
+        {
+            "id": "responding_summons",
+            "title": "How to Respond to a Court Summons",
+            "category": "Defendant Procedures",
+            "content": "When you receive a court summons, follow these steps:\n\n1. **Read Carefully**: Understand the case details, court name, case number, and appearance date.\n\n2. **Note the Deadline**: You typically have 30 days from receipt to file a written statement. Some courts allow up to 90 days with permission.\n\n3. **Appear on the Date**: Appear in person or through an advocate on the specified date. Non-appearance may result in ex-parte proceedings.\n\n4. **File Written Statement**: Prepare and file your written statement that:\n   - Responds to each paragraph of the plaint\n   - States your defense clearly\n   - Includes any counter-claims if applicable\n   - Attaches supporting documents\n\n5. **Required Documents**:\n   - Copy of the summons\n   - Identity proof\n   - Vakalatnama (if engaging an advocate)\n   - Documentary evidence for your defense\n\n**Consequences of Not Responding**:\n- Court may proceed ex-parte (in your absence)\n- Judgment may be passed against you\n- You may lose the right to present your defense",
+            "source": "Code of Civil Procedure, 1908 - Order V, Order VIII",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "summons",
+                "response",
+                "written statement",
+                "appearance",
+                "ex-parte",
+                "deadline"
+            ]
+        },
+        {
+            "id": "appeal_process",
+            "title": "How to File an Appeal",
+            "category": "Appeals",
+            "content": "If you are aggrieved by a court judgment, you may file an appeal:\n\n**Appeal Hierarchy**:\n- District Court decisions → High Court\n- High Court decisions → Supreme Court\n- Tribunal decisions → Appellate Tribunal or High Court\n\n**Steps to File an Appeal**:\n\n1. **Obtain Certified Copy**: Get a certified copy of the judgment and decree from the lower court.\n\n2. **Calculate Limitation Period**:\n   - First Appeal: 90 days from the date of decree\n   - Second Appeal: 90 days from first appellate decree\n   - Supreme Court: 90 days from High Court judgment\n\n3. **Prepare Appeal Memorandum**:\n   - Grounds of appeal (specific errors in the lower court judgment)\n   - Prayer for relief\n   - Facts of the case in brief\n\n4. **Pay Court Fees**: Appeal court fees are calculated based on the suit value and court rules.\n\n5. **File the Appeal**: Submit at the appellate court registry with all required documents.\n\n6. **Serve Notice**: The appellate court will issue notice to the respondent.\n\n**Stay Application**: If you want to pause the lower court decree's execution, file a stay application along with the appeal.",
+            "source": "Code of Civil Procedure, 1908 - Section 96, Order XLI",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "appeal",
+                "high court",
+                "supreme court",
+                "limitation",
+                "stay",
+                "grounds of appeal"
+            ]
+        },
+        {
+            "id": "bail_application",
+            "title": "Bail Application Procedure",
+            "category": "Criminal Procedures",
+            "content": "Bail allows an accused person to be released from custody pending trial:\n\n**Types of Bail**:\n1. **Regular Bail**: Applied after arrest, under Section 437/439 CrPC\n2. **Anticipatory Bail**: Applied before arrest, under Section 438 CrPC\n3. **Interim Bail**: Temporary bail pending hearing of regular bail\n\n**How to Apply for Bail**:\n\n1. **Prepare the Application**:\n   - Personal details of the accused\n   - FIR/Case details\n   - Grounds for bail (e.g., no flight risk, cooperation with investigation)\n   - Willingness to comply with conditions\n\n2. **Required Documents**:\n   - Copy of FIR (if available)\n   - Identity and address proof\n   - Surety documents (property papers, income proof of surety)\n   - Vakalatnama\n\n3. **File in Appropriate Court**:\n   - Sessions Court for non-bailable offences\n   - Magistrate Court for bailable offences\n   - High Court for anticipatory bail in serious cases\n\n4. **Hearing**: Court hears arguments from both sides.\n\n5. **Bail Order**: If granted, the order specifies:\n   - Bail bond amount\n   - Number of sureties required\n   - Conditions (e.g., passport surrender, regular appearance)\n\n6. **Execute Bail Bond**: Submit bail bond and surety documents to secure release.",
+            "source": "Code of Criminal Procedure, 1973 - Sections 436-450",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "bail",
+                "anticipatory bail",
+                "surety",
+                "bond",
+                "criminal",
+                "arrest"
+            ]
+        },
+        {
+            "id": "case_status_tracking",
+            "title": "How to Track Your Case Status",
+            "category": "Case Management",
+            "content": "You can track your case status through multiple channels:\n\n**Online Portals**:\n\n1. **eCourts Services Portal** (ecourts.gov.in):\n   - Search by CNR number, case number, party name, or advocate name\n   - View case status, hearing dates, orders, and judgments\n   - Available for District Courts and High Courts\n\n2. **High Court Websites**: Each High Court has its own case status portal\n\n3. **Supreme Court Portal** (sci.gov.in): For Supreme Court cases\n\n**eCourts Mobile App**:\n- Download from Google Play Store or Apple App Store\n- Same features as the web portal\n- Push notifications for case updates\n\n**What Information is Available**:\n- Next hearing date\n- Case stage (filing, evidence, arguments, etc.)\n- Orders passed\n- Judge assigned\n- Case history and proceedings\n\n**CNR Number**:\nThe Case Number Record (CNR) is a unique 16-digit number assigned to each case. Format: STATE-DISTRICT-COURT-YEAR-NUMBER\n\n**Alternative Methods**:\n- Visit the court's information counter\n- Contact your advocate\n- Check the daily cause list displayed at the court",
+            "source": "eCourts Project, Department of Justice",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "case status",
+                "eCourts",
+                "CNR",
+                "hearing date",
+                "tracking",
+                "online"
+            ]
+        },
+        {
+            "id": "court_fees",
+            "title": "Understanding Court Fees",
+            "category": "Financial Procedures",
+            "content": "Court fees are mandatory payments for filing cases and documents:\n\n**Types of Court Fees**:\n\n1. **Ad Valorem Fee**: Calculated as a percentage of the suit value\n   - Typically 1-10% depending on state and suit type\n   - Used for money suits, property disputes\n\n2. **Fixed Fee**: Flat amount for specific types of cases\n   - Matrimonial petitions\n   - Writ petitions\n   - Bail applications\n\n**How to Calculate**:\n- Refer to your state's Court Fees Act\n- Consult the court's fee calculator (available at many courts)\n- Ask at the court's filing counter\n\n**Payment Methods**:\n- Court fee stamps (affixed on documents)\n- e-Payment through eCourts portal\n- Demand draft or banker's cheque\n- Cash payment at designated counters\n\n**Fee Exemptions**:\n- Indigent persons (pauper suits) - exemption or deferment\n- Legal aid beneficiaries\n- Specific categories as per state rules\n\n**Refund of Court Fees**:\n- Partial refund if case settled before hearing\n- Full refund if filing rejected for technical reasons\n- Application must be made within the prescribed period",
+            "source": "Court Fees Act, 1870 & State Court Fees Acts",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "court fees",
+                "ad valorem",
+                "stamps",
+                "payment",
+                "exemption",
+                "refund"
+            ]
+        },
+        {
+            "id": "adjournment_process",
+            "title": "How to Request an Adjournment",
+            "category": "Court Proceedings",
+            "content": "An adjournment postpones a hearing to a future date:\n\n**Valid Grounds for Adjournment**:\n- Absence of essential witness\n- Medical emergency (with proof)\n- Advocate's unavailability due to other court commitments\n- Need for additional documents or evidence\n- Settlement negotiations in progress\n\n**How to Request**:\n\n1. **Written Application**: File an application stating:\n   - Case number and parties\n   - Date of current hearing\n   - Reason for adjournment\n   - Proposed next date (if any)\n   - Supporting documents\n\n2. **File Before the Hearing Date**: Submit in advance when possible.\n\n3. **Oral Request**: In urgent situations, request orally on the hearing date.\n\n**Court's Discretion**:\n- Adjournment is not a right; it's at the court's discretion\n- Courts may impose costs for repeated adjournments\n- Maximum 3 adjournments typically allowed per party\n\n**Costs**:\n- Courts often award costs to the other party\n- Amount varies by court and circumstances\n- Typically Rs. 500 to Rs. 5000 per adjournment\n\n**No Adjournment Situations**:\n- Final arguments stage (strict approach)\n- Already adjourned multiple times\n- When the other party protests",
+            "source": "Code of Civil Procedure, 1908 - Order XVII",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "adjournment",
+                "postponement",
+                "hearing date",
+                "costs",
+                "request"
+            ]
+        },
+        {
+            "id": "document_filing",
+            "title": "Document Filing Requirements",
+            "category": "Filing Procedures",
+            "content": "Proper document filing is essential for smooth case proceedings:\n\n**General Requirements**:\n\n1. **Paper Quality**: Typed or printed on A4 size white paper\n2. **Margins**: Adequate margins on all sides (typically 1.5 inches left, 1 inch others)\n3. **Page Numbers**: All pages must be numbered\n4. **Copies**: Multiple copies as required:\n   - Original for court record\n   - Copy for each opposite party\n   - Copy for your own record\n\n**Document Checklist for Filing**:\n\n| Document Type | Copies Required | Attestation Needed |\n|--------------|-----------------|--------------------|\n| Plaint/Petition | Court + Defendants + 1 | Signature |\n| Written Statement | Court + Plaintiffs + 1 | Signature |\n| Affidavit | As directed | Notarized |\n| Vakalatnama | 1 | Signature + Advocate's Seal |\n| Documentary Evidence | Court + Other party | Certified copies for official docs |\n\n**Certification**:\n- Official documents: Get certified copies from issuing authority\n- Private documents: Self-attestation or notarization\n- Foreign documents: Apostille or consular attestation\n\n**Electronic Filing**:\n- Available in some High Courts and Supreme Court\n- Digital signature required\n- Upload documents in PDF format (typically < 10MB per file)",
+            "source": "High Court Rules, eFiling Guidelines",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "documents",
+                "filing",
+                "copies",
+                "attestation",
+                "certification",
+                "eFiling"
+            ]
+        },
+        {
+            "id": "legal_aid",
+            "title": "Free Legal Aid Services",
+            "category": "Legal Assistance",
+            "content": "Legal aid provides free legal services to eligible persons:\n\n**Who is Eligible**:\n\n1. **Financial Criteria**: Annual income below the threshold (varies by state, typically Rs. 3-9 lakhs)\n2. **Special Categories** (regardless of income):\n   - SC/ST community members\n   - Women and children\n   - Persons with disabilities\n   - Industrial workmen\n   - Victims of trafficking\n   - Persons in custody\n   - Disaster victims\n\n**How to Apply**:\n\n1. **Visit DLSA Office**: Go to the District Legal Services Authority office at the district court complex.\n\n2. **Submit Application**:\n   - Legal Aid Application Form\n   - Income certificate or proof\n   - Category certificate (if applicable)\n   - Case details and documents\n\n3. **Verification**: Authority verifies eligibility.\n\n4. **Assignment**: A panel advocate is assigned to your case.\n\n**Services Provided**:\n- Free legal representation in courts\n- Drafting of legal documents\n- Legal advice and counseling\n- Lok Adalat facilitation\n\n**Contact**:\n- National Legal Services Authority (NALSA): nalsa.gov.in\n- Toll-free Helpline: 15100\n- District Legal Services Authority at your district court",
+            "source": "Legal Services Authorities Act, 1987",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "legal aid",
+                "free lawyer",
+                "NALSA",
+                "DLSA",
+                "eligibility",
+                "poor"
+            ]
+        },
+        {
+            "id": "consumer_complaint",
+            "title": "Filing a Consumer Complaint",
+            "category": "Consumer Court",
+            "content": "Consumer courts handle disputes related to goods and services:\n\n**Jurisdiction Based on Value**:\n\n| Court | Claim Value |\n|-------|-------------|\n| District Consumer Forum | Up to Rs. 1 crore |\n| State Consumer Commission | Rs. 1-10 crore |\n| National Consumer Commission | Above Rs. 10 crore |\n\n**Who Can File**:\n- Consumer who purchased goods/services\n- Legal heirs of deceased consumer\n- Consumer associations (registered)\n- Central/State Government\n\n**How to File**:\n\n1. **Draft Complaint**: Include:\n   - Consumer and opposite party details\n   - Description of goods/services\n   - Nature of defect or deficiency\n   - Relief sought\n   - Evidence and bills\n\n2. **Attach Documents**:\n   - Bills and receipts\n   - Warranty cards\n   - Written complaints to seller (if any)\n   - Evidence of defect (photos, reports)\n\n3. **Pay Fees**: Nominal filing fee based on claim value\n\n4. **File Online or Offline**:\n   - Online: edaakhil.nic.in\n   - Offline: At the consumer court registry\n\n**Timeline**:\n- Complaint must be filed within 2 years of cause of action\n- Courts aim to dispose within 3-5 months",
+            "source": "Consumer Protection Act, 2019",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "consumer",
+                "complaint",
+                "defect",
+                "deficiency",
+                "goods",
+                "services",
+                "refund"
+            ]
+        },
+        {
+            "id": "execution_decree",
+            "title": "Execution of Court Decree",
+            "category": "Post-Judgment",
+            "content": "After obtaining a favorable judgment, you may need to execute the decree:\n\n**What is Execution**:\nThe process of enforcing a court's judgment when the losing party does not comply voluntarily.\n\n**How to Apply for Execution**:\n\n1. **File Execution Petition**: Submit to the court that passed the decree\n   - Details of the decree\n   - Amount due (with interest)\n   - Property/assets of the judgment debtor\n   - Mode of execution requested\n\n2. **Types of Execution**:\n   - Attachment and sale of property\n   - Arrest and detention of judgment debtor\n   - Appointment of receiver\n   - Delivery of property possession\n   - Garnishee orders (attachment of bank accounts)\n\n3. **Limitation Period**: 12 years from the date of decree\n\n**Steps After Filing**:\n\n1. Court issues notice to judgment debtor\n2. Hearing on execution petition\n3. Order for execution mode\n4. Execution proceedings (attachment, sale, etc.)\n5. Satisfaction of decree\n\n**Court Fees**: Nominal fee for execution petition\n\n**Challenges**:\n- Judgment debtor may file objections\n- Third-party claims on attached property\n- Stay from appellate court",
+            "source": "Code of Civil Procedure, 1908 - Order XXI",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "execution",
+                "decree",
+                "attachment",
+                "enforcement",
+                "judgment debtor",
+                "property"
+            ]
+        },
+        {
+            "id": "court_timings",
+            "title": "Court Working Hours and Timings",
+            "category": "General Information",
+            "content": "Indian courts follow specific working hours and schedules:\n\n**Standard Court Timings**:\n\n| Court Type | Opening Time | Closing Time | Lunch Break |\n|------------|--------------|--------------|-------------|\n| Supreme Court | 10:30 AM | 4:00 PM | 1:00 PM - 2:00 PM |\n| High Courts | 10:00/10:30 AM | 4:00/4:30 PM | 1:00 PM - 2:00 PM |\n| District Courts | 10:00 AM | 5:00 PM | 1:30 PM - 2:30 PM |\n| Magistrate Courts | 10:00 AM | 5:00 PM | 1:30 PM - 2:30 PM |\n\n**Filing Counter Timings**:\n- Usually open from 10:00 AM to 4:30 PM\n- Closed during lunch (1:00 PM - 2:00 PM)\n- May close early on Saturdays (if working)\n\n**Working Days**:\n- Monday to Friday: Regular working days\n- Saturday: Some courts work on alternating Saturdays\n- Sunday: Closed\n\n**Summer Timings** (May-July in some states):\n- Courts may open earlier (9:30 AM) to avoid afternoon heat\n- Timings vary by state High Court rules\n\n**Important Notes**:\n- Arrive 30 minutes before your hearing time\n- Urgent matters (bail, etc.) may be heard before regular hours\n- Check specific court website for exact timings\n- Timings may vary during vacation periods",
+            "source": "Supreme Court Rules, High Court Rules",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "court timings",
+                "working hours",
+                "opening time",
+                "closing time",
+                "court schedule",
+                "lunch break",
+                "when does court open",
+                "when does court close"
+            ]
+        },
+        {
+            "id": "court_holidays",
+            "title": "Court Holidays and Vacations",
+            "category": "General Information",
+            "content": "Courts observe holidays and vacation periods throughout the year:\n\n**Types of Court Holidays**:\n\n1. **National Holidays**:\n   - Republic Day (26th January)\n   - Independence Day (15th August)\n   - Gandhi Jayanti (2nd October)\n\n2. **Gazetted Holidays**:\n   - Diwali (2-3 days)\n   - Holi\n   - Dussehra\n   - Eid-ul-Fitr\n   - Eid-ul-Adha\n   - Christmas\n   - Good Friday\n   - State-specific festivals\n\n3. **Court Vacations**:\n   - **Summer Vacation**: Usually 6-7 weeks (May-June/July)\n   - **Winter Vacation**: Usually 2-3 weeks (December-January)\n   - **Dussehra/Diwali Vacation**: 1-2 weeks (October-November)\n\n**During Vacations**:\n- Vacation Benches hear urgent matters\n- Only urgent cases like bail, injunctions are taken up\n- Regular cases are not listed\n\n**Holiday Calendar**:\n- Published annually by each High Court\n- Available on respective High Court websites\n- Typically released in December for the following year\n\n**How to Check Holidays**:\n- Visit your High Court's official website\n- Check the 'Calendar' or 'Holiday List' section\n- District courts follow the same calendar",
+            "source": "Negotiable Instruments Act, High Court Notifications",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "court holidays",
+                "vacation",
+                "summer vacation",
+                "winter vacation",
+                "court closed",
+                "holiday list",
+                "court calendar"
+            ]
+        },
+        {
+            "id": "court_dress_code",
+            "title": "Court Dress Code and Etiquette",
+            "category": "General Information",
+            "content": "Courts have specific dress codes and behavioral expectations:\n\n**Dress Code for Advocates**:\n- White shirt and white bands\n- Black coat/gown\n- Black trousers/saree\n- Black shoes\n- Advocates' gown mandatory in High Courts and Supreme Court\n\n**Dress Code for Litigants (General Public)**:\n- Formal attire recommended\n- Men: Trousers and full-sleeve shirt (tucked in)\n- Women: Saree, salwar kameez, or formal western wear\n- Avoid: Shorts, sleeveless tops, casual wear, slippers\n\n**What NOT to Wear**:\n- Jeans and t-shirts (may be objected to in some courts)\n- Shorts or bermudas\n- Sleeveless or revealing clothing\n- Open footwear like slippers or flip-flops\n- Flashy or loud colors\n\n**General Court Etiquette**:\n- Stand when the judge enters or leaves\n- Address the judge as \"Your Honour\" or \"My Lord/Lady\"\n- Do not speak unless permitted\n- Switch off or silence mobile phones\n- No photography or recording allowed\n- Do not eat or drink inside the courtroom\n- Maintain silence and decorum\n\n**Security Requirements**:\n- Carry a valid ID proof\n- Bags may be checked at entry\n- Electronic devices may need to be deposited",
+            "source": "Bar Council Rules, Court Practice Guidelines",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "dress code",
+                "what to wear",
+                "court attire",
+                "etiquette",
+                "behavior",
+                "formal dress",
+                "court rules"
+            ]
+        },
+        {
+            "id": "cause_list",
+            "title": "Understanding the Cause List",
+            "category": "Court Proceedings",
+            "content": "The cause list is a daily schedule of cases to be heard in court:\n\n**What is a Cause List?**\nA cause list is the official list of cases scheduled to be heard on a particular day in a court. It shows which cases will be taken up by which judge/bench.\n\n**Information in a Cause List**:\n- Case number and type\n- Names of parties (Petitioner vs. Respondent)\n- Names of advocates\n- Court/Bench number\n- Serial number (order of hearing)\n- Stage of case (admission, arguments, judgment, etc.)\n\n**Types of Cause Lists**:\n1. **Daily Cause List**: Cases for each day\n2. **Advance Cause List**: Cases for upcoming days\n3. **Supplementary List**: Additional urgent cases\n\n**How to Check Cause List**:\n- Visit court's official website\n- Check eCourts portal (ecourts.gov.in)\n- Physical display boards at court premises\n- Published the previous evening or early morning\n\n**Understanding Your Position**:\n- Cases are called in serial number order\n- Item 1 is heard first, then Item 2, and so on\n- However, order may change based on:\n  - Urgency\n  - Advocate availability\n  - Court's discretion\n\n**Tips**:\n- Check cause list the night before your hearing\n- Note your item/serial number\n- Arrive before your expected turn",
+            "source": "Court Registry Guidelines",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "cause list",
+                "court list",
+                "daily list",
+                "case listing",
+                "hearing schedule",
+                "board",
+                "item number"
+            ]
+        },
+        {
+            "id": "certified_copies",
+            "title": "How to Get Certified Copies of Court Documents",
+            "category": "Documentation",
+            "content": "Certified copies are official copies of court documents needed for various purposes:\n\n**What Documents Can You Get?**\n- Judgments and decrees\n- Orders (interim and final)\n- Pleadings (plaint, written statement)\n- FIR copies\n- Bail orders\n- Any document on court record\n\n**How to Apply**:\n\n1. **Identify the Document**: Note the case number, year, and type of document needed.\n\n2. **Fill Application Form**: Available at the copying section/Nazarat.\n\n3. **Pay Fees**:\n   - Urgent copy: Higher fee, delivered in 1-3 days\n   - Ordinary copy: Lower fee, may take 7-15 days\n   - Fee calculated per page (varies by court)\n\n4. **Submit Application**: At the copying section of the court.\n\n5. **Collect Copy**: On the specified date with acknowledgment slip.\n\n**Online Certified Copies** (where available):\n- Some High Courts offer online application\n- Payment through net banking/cards\n- Copy sent by post or available for download\n\n**Typical Fees**:\n- Rs. 5-10 per page for ordinary copies\n- Rs. 15-25 per page for urgent copies\n- Additional charges for attestation\n\n**Who Can Apply**:\n- Parties to the case\n- Their advocates\n- Third parties (with court permission for certain documents)\n\n**Time Required**:\n- Urgent: 1-3 working days\n- Ordinary: 7-15 working days\n- Complex/old records: May take longer",
+            "source": "High Court Rules, Copying Section Guidelines",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "certified copy",
+                "court copy",
+                "judgment copy",
+                "order copy",
+                "copying section",
+                "nazarat",
+                "document copy"
+            ]
+        },
+        {
+            "id": "fir_process",
+            "title": "How to File an FIR (First Information Report)",
+            "category": "Criminal Procedures",
+            "content": "An FIR is the first step in criminal proceedings:\n\n**What is an FIR?**\nFirst Information Report (FIR) is a written document prepared by police when they receive information about a cognizable offence.\n\n**Where to File**:\n- At the police station having jurisdiction over the area where the offence occurred\n- Online FIR available in many states for certain offences\n\n**How to File an FIR**:\n\n1. **Visit the Police Station**: Go to the nearest police station (preferably where the crime occurred).\n\n2. **Provide Information**:\n   - Your name and address\n   - Date, time, and place of the incident\n   - Description of what happened\n   - Names/descriptions of accused (if known)\n   - Names of witnesses (if any)\n   - Details of property involved (if any)\n\n3. **Get it Written**: The officer will record your statement.\n\n4. **Verify and Sign**: Read the FIR carefully before signing.\n\n5. **Get Free Copy**: You are entitled to a free copy of the FIR.\n\n**Important Rights**:\n- Police MUST register FIR for cognizable offences\n- Free copy of FIR must be provided\n- Women can give statement at their residence\n- FIR can be filed by any person, not just the victim\n\n**If Police Refuse to Register FIR**:\n- Send written complaint to SP/Commissioner\n- Approach the Magistrate under Section 156(3) CrPC\n- File complaint in State Human Rights Commission\n\n**Zero FIR**:\n- Can be filed at ANY police station regardless of jurisdiction\n- Will be transferred to the appropriate station later",
+            "source": "Code of Criminal Procedure, 1973 - Section 154",
+            "last_updated": "2025-12-01",
+            "keywords": [
+                "FIR",
+                "first information report",
+                "police complaint",
+                "file complaint",
+                "police station",
+                "crime report",
+                "zero FIR"
+            ]
+        }
+    ],
+    "metadata": {
+        "version": "1.1",
+        "last_updated": "2026-01-07",
+        "source_authority": "Based on Indian procedural laws and official court guidelines",
+        "disclaimer": "This information is for educational purposes only and does not constitute legal advice."
+    }
+}
